@@ -1,30 +1,57 @@
-# Hey, I am currently a Mechanical Engineering Student.
+# 👋 Hey, I'm an Engineering Student
 
-I'm an ambitious and self-driven engineering student with a passion for technology, innovation, and understanding how things work.
+### Engineering | Artificial Intelligence | Emerging Technology | Finance
 
-I'm particularly interested in the intersection of **engineering, artificial intelligence, robotics, and finance**. I enjoy exploring emerging technologies, learning new skills, and building projects that challenge me to think creatively and solve real-world problems.
+I'm an ambitious and self-driven engineering student passionate about technology, innovation, and solving real-world problems.
 
-### 🚀 Areas of Interest
+My interests span across engineering, artificial intelligence, robotics, aerospace, defense technology, and financial markets. I'm constantly exploring new fields, developing technical skills, and looking for opportunities to understand and contribute to the technologies shaping our future.
+
+---
+
+## 🚀 Areas of Interest
+
+- 🤖 Artificial Intelligence & Machine Learning
+- 🦾 Robotics, Automation & Intelligent Systems
+- 🚀 Aerospace, Space & Defense Technology
+- ⚡ Sustainable Energy & Engineering Innovation
+- 💻 Big Tech, Software & Emerging Technologies
+- 📈 Financial Markets, Trading & Private Equity
+- 📊 Data Science & Technology
+
+## 🛠️ Technologies & Tools
+
+### Programming & Computing
+
+[![My Skills](https://skillicons.dev/icons?i=python,cpp,matlab)](https://skillicons.dev)
+
+### Engineering & Design
+
+![AutoCAD](https://img.shields.io/badge/AutoCAD-E51050?style=flat-square&logo=autodesk&logoColor=white)
+![Autodesk](https://img.shields.io/badge/Autodesk-0696D7?style=flat-square&logo=autodesk&logoColor=white)
+![SolidWorks](https://img.shields.io/badge/SolidWorks-FF0000?style=flat-square&logo=dassaultsystemes&logoColor=white)
+
+## 📚 Currently Learning
+
+- Python Programming
+- C++ Programming
 - Artificial Intelligence & Machine Learning
-- Robotics & Automation
-- Aerospace, Space & Defense Technology
-- Big Tech & Emerging Technologies
-- Private Equity, Financial Markets & Trading
-- Sustainable Energy & Engineering Innovation
-- Data Science & Technology
+- Engineering Design & Simulation
+- Data Analysis and Computational Problem Solving
 
-### 🛠️ Technologies & Tools
-- **Engineering & Design:** AutoCAD, Autodesk, SolidWorks
-- **Programming:** Python (currently learning), C++
-- **Technical Computing:** MATLAB
+## 🔭 What I'm Working Toward
 
-### 🎯 Currently
-- Expanding my programming and engineering skill set.
-- Learning more about AI, machine learning, and robotics.
-- Exploring the intersection of technology, business, and finance.
-- Building projects and developing practical technical experience.
+I'm focused on developing a strong foundation in engineering, programming, and technology while exploring opportunities across industries that are shaping the future.
 
-### 💡 My Mindset
-I'm always open to exploring new fields, taking on challenges, and learning from people who think differently. I'm driven by curiosity, continuous improvement, and the ambition to contribute to technologies that shape the future.
+I'm especially interested in projects involving AI, robotics, aerospace, automation, and other emerging technologies.
 
-**Always learning. Always building. Always looking forward.**
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=transparent)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=transparent)
+
+---
+
+### 💡 Always Learning. Always Building. Always Exploring.
+
+*Driven by curiosity, motivated by innovation, and focused on what's next.*

@@ -1,4 +1,4 @@
-# Hey, I'm an Engineering Student.
+# Hey, I am currently a Mechanical Engineering Student.
 
 I'm an ambitious and self-driven engineering student with a passion for technology, innovation, and understanding how things work.
 

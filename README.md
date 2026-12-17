@@ -1,6 +1,6 @@
 # Blake Dasta
 
-### Engineering Student | AI & Robotics | Emerging Technology
+### Mechanical Engineering Student | AI & Robotics | Emerging Technology
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Exploring+the+Future+of+Technology;Engineering+%7C+AI+%7C+Robotics;Always+Learning.+Always+Building." alt="Typing introduction" />
